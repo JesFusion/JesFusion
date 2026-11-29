@@ -1,6 +1,6 @@
 # Hi, I'm Nwachukwu Jesse Chijioke 👋
 
-### **DevOps & Cloud Automation Engineer**
+### **DevOps/SRE/Cloud Automation Engineer**
 *Architecting high-availability infrastructure, automated pipelines, and cloud-native systems.*
 
 ---
