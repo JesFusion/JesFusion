@@ -4,86 +4,6 @@
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* =========================================================
-     1. Particle network canvas background
-     ========================================================= */
-  function initParticleField() {
-    const canvas = document.getElementById('particle-field');
-    if (!canvas) return;
-    const ctx = canvas.getContext('2d');
-
-    let width, height, particles;
-    const COLORS = ['rgba(0, 242, 254,', 'rgba(16, 185, 129,'];
-    const LINK_DIST = 140;
-    const PARTICLE_COUNT_BASE = 70;
-
-    function resize() {
-      width = canvas.width = window.innerWidth;
-      height = canvas.height = window.innerHeight;
-    }
-
-    function makeParticles() {
-      const count = Math.min(PARTICLE_COUNT_BASE, Math.floor((width * height) / 18000));
-      particles = Array.from({ length: count }, () => ({
-        x: Math.random() * width,
-        y: Math.random() * height,
-        vx: (Math.random() - 0.5) * 0.18,
-        vy: (Math.random() - 0.5) * 0.18,
-        r: Math.random() * 1.4 + 0.6,
-        c: COLORS[Math.floor(Math.random() * COLORS.length)]
-      }));
-    }
-
-    function step() {
-      ctx.clearRect(0, 0, width, height);
-
-      for (const p of particles) {
-        p.x += p.vx;
-        p.y += p.vy;
-        if (p.x < 0 || p.x > width) p.vx *= -1;
-        if (p.y < 0 || p.y > height) p.vy *= -1;
-
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = p.c + '0.55)';
-        ctx.fill();
-      }
-
-      for (let i = 0; i < particles.length; i++) {
-        for (let j = i + 1; j < particles.length; j++) {
-          const a = particles[i], b = particles[j];
-          const dx = a.x - b.x, dy = a.y - b.y;
-          const dist = Math.sqrt(dx * dx + dy * dy);
-          if (dist < LINK_DIST) {
-            const alpha = (1 - dist / LINK_DIST) * 0.16;
-            ctx.beginPath();
-            ctx.moveTo(a.x, a.y);
-            ctx.lineTo(b.x, b.y);
-            ctx.strokeStyle = `rgba(0, 242, 254, ${alpha})`;
-            ctx.lineWidth = 1;
-            ctx.stroke();
-          }
-        }
-      }
-
-      if (!prefersReducedMotion) requestAnimationFrame(step);
-    }
-
-    resize();
-    makeParticles();
-    step();
-
-    let resizeTimer;
-    window.addEventListener('resize', () => {
-      clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(() => {
-        resize();
-        makeParticles();
-        if (prefersReducedMotion) step();
-      }, 150);
-    });
-  }
-
-  /* =========================================================
      2. Scroll-triggered entrance animations
      ========================================================= */
   function initScrollReveal() {
@@ -124,8 +44,8 @@
         const rect = card.getBoundingClientRect();
         const px = (e.clientX - rect.left) / rect.width;
         const py = (e.clientY - rect.top) / rect.height;
-        const rotateX = (0.5 - py) * 8;
-        const rotateY = (px - 0.5) * 8;
+        const rotateX = (0.5 - py) * 3.5;
+        const rotateY = (px - 0.5) * 3.5;
 
         if (frame) cancelAnimationFrame(frame);
         frame = requestAnimationFrame(() => {
@@ -380,8 +300,33 @@
     if (el) el.textContent = new Date().getUTCFullYear();
   }
 
+  /* =========================================================
+     10. Footer contact icons — graceful fallback before custom
+     images exist in assets/icons/ (mirrors initHeroAvatar()).
+     ========================================================= */
+  function initContactIcons() {
+    const imgs = document.querySelectorAll('.icon-btn-img');
+    if (!imgs.length) return;
+
+    imgs.forEach((img) => {
+      const btn = img.closest('.icon-btn');
+      if (!btn) return;
+
+      function markMissing() {
+        btn.classList.add('icon-img-missing');
+      }
+
+      // If the image is already broken (e.g. cached 404), fall back immediately.
+      if (img.complete && img.naturalWidth === 0) {
+        markMissing();
+        return;
+      }
+
+      img.addEventListener('error', markMissing, { once: true });
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
-    initParticleField();
     initScrollReveal();
     initCardTilt();
     initTerminalTyping();
@@ -391,9 +336,6 @@
     initToastButtons();
     initStatusClock();
     initFooterYear();
+    initContactIcons();
   });
 })();
-
-
-
-
