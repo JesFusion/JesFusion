@@ -33,7 +33,7 @@ I bring unique value to core engineering operations. I excel at containerizing c
 ---
 
 ### **Projects I'm Working On**
-*   **[DeployConf](https://github.com/JesFusion/DeployConf):** A DevOps registration portal deployed to AWS.
+*   **[DeployConf](https://github.com/JesFusion/DeployConf):** A conference registration web app built as containerized Go (net/http + DynamoDB) and nginx microservices deployed to Amazon EKS via Terraform, Kubernetes, and GitHub Actions with Prometheus/Grafana and EFK observability.
 *   **[Trestle](https://github.com/JesFusion/Trestle):** A self-hosted Kubernetes job dispatch platform in Go, autoscaling on live queue depth, fully observable via Prometheus/Grafana/ELK, provisioned with Terraform via GitHub Actions OIDC, and stress-tested with a boto3 chaos script that kills nodes mid-traffic.
 
 ---
