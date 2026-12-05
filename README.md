@@ -33,8 +33,8 @@ I bring unique value to core engineering operations. I excel at containerizing c
 ---
 
 ### **Projects I'm Working On**
-*   🛠️ **Cloud Infrastructure Automation:** Provisioning secure AWS VPC networks and compute clusters dynamically via Terraform.
-*   🚀 **Production Pipelines:** Crafting modular GitHub Action workflows that auto-test Python environments, run Pytest constraints, build Docker images, and ship to cloud registries.
+*   **[DeployConf](https://github.com/JesFusion/DeployConf):** A DevOps registration portal deployed to AWS.
+*   **[Trestle](https://github.com/JesFusion/Trestle):** A self-hosted Kubernetes job dispatch platform in Go, autoscaling on live queue depth, fully observable via Prometheus/Grafana/ELK, provisioned with Terraform via GitHub Actions OIDC, and stress-tested with a boto3 chaos script that kills nodes mid-traffic.
 
 ---
 
@@ -42,6 +42,6 @@ I bring unique value to core engineering operations. I excel at containerizing c
 
 I am open to **Remote DevOps Roles**, international engineering contracts, and automated infrastructure consultations.
 
-- 📧 **Email**: [jesfusionprox@gmail.com](mailto:jesfusionprox@gmail.com)
-- 💼 **LinkedIn**: [JesFusion LinkedIn](https://www.linkedin.com/in/nwachukwu-jesse-946095330?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-- 💻 **GitHub**: [github.com/JesFusion](https://github.com/JesFusion)
+- **Email**: [jesfusionprox@gmail.com](mailto:jesfusionprox@gmail.com)
+- **LinkedIn**: [JesFusion LinkedIn](https://www.linkedin.com/in/nwachukwu-jesse-946095330?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- **GitHub**: [github.com/JesFusion](https://github.com/JesFusion)
