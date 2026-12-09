@@ -52,7 +52,7 @@
         <span class="hero-fullname">Nwachukwu Jesse Chijioke</span>
       </h1>
       <p class="hero-subline reveal" data-reveal-order="2">
-        DevOps/SRE/Cloud Automation Engineer.
+        DevOps/SRE/Cloud Automation Engineer
       </p>
       <div class="hero-availability reveal" data-reveal-order="3">
         <span class="hero-availability-dot" aria-hidden="true"></span>
@@ -74,7 +74,6 @@
   <section class="skills-band">
   <section class="skills" id="skills">
     <div class="section-head">
-      <!-- <p class="section-eyebrow">01 // TECHNICAL DOMAINS</p> -->
       <h2>Technical domains</h2>
       <p>The tooling and layers I build, automate and keep observable.</p>
     </div>
@@ -210,36 +209,11 @@
 
   <section class="projects" id="projects">
     <div class="section-head">
-      <!-- <p class="section-eyebrow">02 // FEATURED WORK</p> -->
       <h2>Featured projects</h2>
       <p>Infrastructure and delivery systems built for production use.</p>
     </div>
 
     <div class="projects-grid">
-
-
-      <article class="project-card reveal-up">
-        <div class="project-card-top">
-          <h3>InfraWarden</h3>
-          <p>A self-managed 2-node Kubernetes (k3s) cluster on AWS, provisioned end-to-end with Terraform and deployed via OIDC-authenticated GitHub Actions</p>
-          <ul class="pill-row">
-            <li class="pill">AWS/boto3</li>
-            <li class="pill">Linux/Bash</li>
-            <li class="pill">GitHub Actions</li>
-            <li class="pill">Terraform</li>
-            <li class="pill">Kubernetes</li>
-            <li class="pill">Prometheus + Alertmanager + Grafana</li>
-            <li class="pill">ELK(Elasticsearch, Logstash, and Kibana)</li>
-          </ul>
-        </div>
-        <div class="project-card-actions">
-          <a href="https://github.com/JesFusion/InfraWarden" target="_blank" class="btn btn-ghost btn-sm">View repo</a>
-          <button type="button" class="btn btn-disabled btn-sm" aria-disabled="true" data-toast="Project is still being worked on.">Live demo</button>
-        </div>
-      </article>
-
-
-      
 
       <article class="project-card reveal-up">
         <div class="project-card-top">
@@ -260,59 +234,60 @@
       </article>
 
 
-      
-
       <article class="project-card reveal-up">
         <div class="project-card-top">
-          <h3>Production Pipelines</h3>
-          <p>Modular GitHub Action workflows auto-testing Python environments with Pytest, building Docker images, and shipping to cloud registries.</p>
+          <h3>ShipGate</h3>
+          <p>A a GitHub-Actions-native deployment control plane with OIDC-federated AWS auth, environment-gated approvals, automated drift detection, and one-command rollback. Zero static cloud credentials, zero ClickOps</p>
           <ul class="pill-row">
             <li class="pill">GitHub Actions</li>
-            <li class="pill">Docker</li>
-            <li class="pill">Pytest</li>
-            <li class="pill">CI/CD</li>
-          </ul>
-        </div>
-        <div class="project-card-actions">
-          <a href="#" class="btn btn-ghost btn-sm">View repo</a>
-          <a href="#" class="btn btn-solid btn-sm">Live demo</a>
-        </div>
-      </article> -->
-
-
-
-
-
-      
-
-      <article class="project-card reveal-up">
-        <div class="project-card-top">
-          <h3>Reflex</h3>
-          <p>An order-processing microservice deployed on a self-managed Kubernetes cluster (k3s) on AWS, fully instrumented with metrics, logs, and alerting and wired to an autonomous Remediation Controller that reacts to its own alarms</p>
-          <ul class="pill-row">
-            <li class="pill">Python</li>
-            <li class="pill">AWS/boto3</li>
             <li class="pill">FastAPI</li>
             <li class="pill">PostgreSQL</li>
-            <li class="pill">GitHub Actions</li>
             <li class="pill">Docker</li>
-            <li class="pill">Kubernetes (k3s)</li>
-            <li class="pill">Terraform</li>
+            <li class="pill">Pytest</li>
+            <li class="pill">Python Logging</li>
             <li class="pill">Prometheus</li>
             <li class="pill">Grafana</li>
-            <li class="pill">Elasticsearch/Kibana</li>
-            <li class="pill">Filebeat</li>
-            <li class="pill">Pytest</li>
+            <li class="pill">Terraform</li>
+            <li class="pill">AWS/boto3</li>
           </ul>
         </div>
         <div class="project-card-actions">
-          <a href="https://github.com/JesFusion/Reflex" target="_blank" class="btn btn-ghost btn-sm">View repo</a>
+          <a href="https://github.com/JesFusion/ShipGate" target="_blank" class="btn btn-ghost btn-sm">View repo</a>
           <button type="button" class="btn btn-disabled btn-sm" aria-disabled="true" data-toast="Still working on project...">Live demo</button>
         </div>
       </article>
 
-      
 
+          <article class="project-card reveal-up">
+      <div class="project-card-top">
+        <h3>Hermes</h3>
+        <p>A self-hosted Kubernetes job dispatch platform in Go, autoscaling on live queue depth, fully observable via Prometheus/Grafana/ELK, provisioned with Terraform via GitHub Actions OIDC, and stress-tested with a boto3 chaos script that kills nodes mid-traffic</p>
+        <ul class="pill-row">
+          <li class="pill">Golang</li>
+          <li class="pill">Redis</li>
+          <li class="pill">Docker</li>
+          <li class="pill">Kubernetes</li>
+          <li class="pill">Terraform</li>
+          <li class="pill">AWS/boto3</li>
+          <li class="pill">GitHub Actions</li>
+          <li class="pill">Prometheus</li>
+          <li class="pill">Grafana</li>
+          <li class="pill">ELK(Elasticsearch, Logstash, and Kibana)</li>
+        </ul>
+      </div>
+      <div class="project-card-actions">
+        <a href="https://github.com/JesFusion/Hermes" target="_blank" class="btn btn-ghost btn-sm">View repo</a>
+        <button type="button" class="btn btn-disabled btn-sm" aria-disabled="true" data-toast="Project is still being worked on.">Live demo</button>
+      </div>
+    </article>
+
+
+
+    </div>
+
+    <div class="projects-more">
+      <a href="#!" class="btn btn-solid btn-more-projects" data-toast="More projects coming soon...">More Projects <span aria-hidden="true">&rarr;</span></a>
+      <!-- <a href="projects.html" class="btn btn-solid btn-more-projects">More Projects <span aria-hidden="true">&rarr;</span></a> -->
     </div>
   </section>
 
@@ -325,13 +300,6 @@
       <p>Open to DevOps, cloud automation and platform engineering work.</p>
     </div>
 
-    <!--
-      Drop your own icon images into assets/icons/ to replace the placeholders below:
-      email.png, linkedin.png, github.png, whatsapp.png, call.png
-      (swap the .png extension in each src for .svg or .webp if you prefer a different format).
-      See assets/icons/README.txt for recommended sizing. Until a real image loads, a
-      two-letter fallback label is shown automatically via initContactIcons() in script.js.
-    -->
     <div class="footer-icons">
       <a href="mailto:jesfusionprox@gmail.com" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Email" data-tip="Email">
         <img class="icon-btn-img" src="assets/icons/email.png" alt="" aria-hidden="true">
