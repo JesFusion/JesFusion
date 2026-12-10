@@ -3,9 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JesFusion Landing Page</title>
+<title>JesFusion</title>
 <meta name="description" content="Portfolio of Nwachukwu Jesse Chijioke, a DevOps and Cloud Automation Engineer building automated pipelines, cloud-native infrastructure and self-healing systems.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjMGYxNzJhIi8+CjxjaXJjbGUgY3g9IjMyIiBjeT0iMTQiIHI9IjQuNSIgZmlsbD0iIzBkOTQ4OCIvPgo8Y2lyY2xlIGN4PSIxNCIgY3k9IjQyIiByPSI0LjUiIGZpbGw9IiMwNTk2NjkiLz4KPGNpcmNsZSBjeD0iNTAiIGN5PSI0MiIgcj0iNC41IiBmaWxsPSIjMDU5NjY5Ii8+CjxjaXJjbGUgY3g9IjMyIiBjeT0iNTAiIHI9IjMuNSIgZmlsbD0iIzBkOTQ4OCIvPgo8cGF0aCBkPSJNMzIgMTQgTDE0IDQyIE0zMiAxNCBMNTAgNDIgTTE0IDQyIEwzMiA1MCBNNTAgNDIgTDMyIDUwIE0xNCA0MiBMNTAgNDIiIHN0cm9rZT0iIzBkOTQ4OCIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1vcGFjaXR5PSIwLjU1IiBmaWxsPSJub25lIi8+Cjwvc3ZnPgo=">
+<link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -13,14 +14,7 @@
 </head>
 <body>
 
-<!-- <div class="status-bar">
-  <div class="status-bar-inner">
-    <span class="status-dot" aria-hidden="true"></span>
-    <span class="status-text">infrastructure: stable</span>
-    <span class="status-sep" aria-hidden="true">·</span>
-    <span class="status-clock" id="statusClock">00:00:00 UTC</span>
-  </div>
-</div> -->
+
 
 <header class="site-header">
   <nav class="nav" aria-label="Primary">
@@ -48,21 +42,18 @@
         </div>
       </div>
       <h1 class="hero-name reveal" data-reveal-order="1">
-        <span class="hero-greet">Hi, I'm</span>
+        <!-- <span class="hero-greet">Hi, I'm</span> -->
         <span class="hero-fullname">Nwachukwu Jesse Chijioke</span>
       </h1>
       <p class="hero-subline reveal" data-reveal-order="2">
-        DevOps/SRE/Cloud Automation Engineer
+        Junior DevOps · Cloud · Platform Engineer
       </p>
       <div class="hero-availability reveal" data-reveal-order="3">
         <span class="hero-availability-dot" aria-hidden="true"></span>
-        <span class="hero-availability-text">Open to Remote Jobs</span>
+        <span class="hero-availability-text">Open to Remote Roles</span>
       </div>
       <p class="hero-bio reveal" data-reveal-order="4">
-        I'm driven by one thing: eliminating friction between code and production. I treat every piece
-        of infrastructure as code, automate the pipelines so shipping never depends on me being awake,
-        and build systems that heal themselves before an alert ever reaches a human. Reliability isn't
-        a feature I bolt on afterward, it's the whole point.
+        I focus on reducing friction between code and production using Infrastructure as Code, automated CI/CD pipelines, and practical observability. I build repeatable cloud environments, catch regressions early with tests and telemetry, and document failure and recovery paths clearly.
       </p>
       <div class="hero-actions reveal" data-reveal-order="5">
         <a href="#projects" class="btn btn-ghost">View projects</a>
@@ -84,7 +75,7 @@
       <article class="skill-card reveal-up" data-card="cloud">
         <div class="skill-head">
           <h3>Cloud &amp; IaC</h3>
-          <p class="skill-domain">Amazon Web Services (AWS), Terraform, boto3</p>
+          <p class="skill-domain">AWS, Terraform, boto3</p>
         </div>
         <div class="skill-visual" aria-hidden="true">
           <svg class="node-net" viewBox="0 0 220 120" preserveAspectRatio="xMidYMid meet">
@@ -111,14 +102,14 @@
             </circle>
           </svg>
 </div>
-        <p class="skill-footnote">Provisioning reproducible, auditable infrastructure as code.</p>
+        <p class="skill-footnote">Provisioning modular cloud resources, IAM/OIDC roles, and repeatable environments with state tracking.</p>
       </article>
 
       <!-- Card 2: CI/CD & Automation -->
       <article class="skill-card reveal-up" data-card="cicd">
         <div class="skill-head">
           <h3>CI/CD &amp; Automation</h3>
-          <p class="skill-domain">GitHub Actions, Git, POSIX Compliant Shell Scripting</p>
+          <p class="skill-domain">GitHub Actions, Git, POSIX Shell</p>
         </div>
         <div class="skill-visual" aria-hidden="true">
           <div class="pipeline">
@@ -139,14 +130,14 @@
             </div>
           </div>
         </div>
-        <p class="skill-footnote">Pipelines that test, build and ship on every push.</p>
+        <p class="skill-footnote">Automating build, test, lint, and deploy workflows with environment checks and rollback paths.</p>
       </article>
 
       <!-- Card 3: Containers & Systems -->
       <article class="skill-card reveal-up" data-card="containers">
         <div class="skill-head">
           <h3>Containers &amp; Systems</h3>
-          <p class="skill-domain">Docker, Kubernetes (k8s), Linux Architecture</p>
+          <p class="skill-domain">Docker, Kubernetes, Linux</p>
         </div>
         <div class="skill-visual" aria-hidden="true">
           <div class="mini-terminal">
@@ -159,21 +150,21 @@
             </div>
           </div>
         </div>
-        <p class="skill-footnote">Containerized workloads, composed services, tuned Linux hosts.</p>
+        <p class="skill-footnote">Containerizing services, managing local/test clusters, and handling Linux permissions, processes, and networking.</p>
       </article>
 
       <!-- Card 4: Testing & Observability -->
       <article class="skill-card reveal-up" data-card="observability">
         <div class="skill-head">
           <h3>Testing &amp; Observability</h3>
-          <p class="skill-domain">Python, Pytest, Logging Pipelines, Prometheus, Grafana</p>
+          <p class="skill-domain">Python, Pytest, Prometheus, Grafana, ELK</p>
         </div>
         <div class="skill-visual skill-visual-obs" aria-hidden="true">
           <div class="obs-panel">
-            <div class="obs-uptime">
+            <!-- <div class="obs-uptime">
               <span class="obs-uptime-dot"></span>
               <span class="obs-uptime-text">99.99% uptime</span>
-            </div>
+            </div> -->
 
             <div class="obs-metric" data-metric="cpu">
               <div class="obs-metric-row">
@@ -200,7 +191,7 @@
             </div>
           </div>
         </div>
-        <p class="skill-footnote">Metrics, logs and traces that surface failure before users do.</p>
+        <p class="skill-footnote">Adding health/integration checks, structured logs, and dashboards to debug failures faster.</p>
       </article>
 
     </div>
@@ -218,18 +209,25 @@
       <article class="project-card reveal-up">
         <div class="project-card-top">
           <h3>DeployConf</h3>
-          <p>A registration portal for a DevOps conference, structuring the codebase into isolated frontend and service layers for modular, repeatable deployment.</p>
+          <p>Containerized conference registration web app built with Go (net/http + DynamoDB) and nginx microservices, provisioned on Amazon EKS with Terraform, deployed via GitHub Actions, and instrumented with Prometheus, Grafana, and EFK observability</p>
           <ul class="pill-row">
             <li class="pill">Docker</li>
             <li class="pill">AWS</li>
             <li class="pill">FastAPI</li>
             <li class="pill">PostgreSQL</li>
             <li class="pill">GitHub Actions</li>
+            <li class="pill">Kubernetes</li>
+            <li class="pill">Prometheus</li>
+            <li class="pill">Grafana</li>
+            <li class="pill">Terraform</li>
+            <li class="pill">AWS/boto3</li>
+            <li class="pill">Golang</li>
+            <li class="pill">EFK(Elasticsearch, Filebeat, and Kibana)</li>
           </ul>
         </div>
         <div class="project-card-actions">
           <a href="https://github.com/JesFusion/DeployConf" target="_blank" class="btn btn-ghost btn-sm">View repo</a>
-          <button type="button" class="btn btn-disabled btn-sm" aria-disabled="true" data-toast="Live demo will soon be available.">Live demo</button>
+          <!-- <button type="button" class="btn btn-disabled btn-sm" aria-disabled="true" data-toast="Live demo will soon be available.">Live demo</button> -->
         </div>
       </article>
 
@@ -237,7 +235,7 @@
       <article class="project-card reveal-up">
         <div class="project-card-top">
           <h3>ShipGate</h3>
-          <p>A a GitHub-Actions-native deployment control plane with OIDC-federated AWS auth, environment-gated approvals, automated drift detection, and one-command rollback. Zero static cloud credentials, zero ClickOps</p>
+          <p>GitHub Actions deployment control plane using short-lived OIDC AWS credentials, environment approval gates, drift checks, and automated rollback workflows; built to eliminate static keys and manual console changes</p>
           <ul class="pill-row">
             <li class="pill">GitHub Actions</li>
             <li class="pill">FastAPI</li>
@@ -253,7 +251,7 @@
         </div>
         <div class="project-card-actions">
           <a href="https://github.com/JesFusion/ShipGate" target="_blank" class="btn btn-ghost btn-sm">View repo</a>
-          <button type="button" class="btn btn-disabled btn-sm" aria-disabled="true" data-toast="Still working on project...">Live demo</button>
+          <!-- <button type="button" class="btn btn-disabled btn-sm" aria-disabled="true" data-toast="Still working on project...">Live demo</button> -->
         </div>
       </article>
 
@@ -261,7 +259,7 @@
           <article class="project-card reveal-up">
       <div class="project-card-top">
         <h3>Hermes</h3>
-        <p>A self-hosted Kubernetes job dispatch platform in Go, autoscaling on live queue depth, fully observable via Prometheus/Grafana/ELK, provisioned with Terraform via GitHub Actions OIDC, and stress-tested with a boto3 chaos script that kills nodes mid-traffic</p>
+        <p>Self-hosted job dispatch system in Go backed by Redis and Kubernetes, provisioned via Terraform and GitHub Actions OIDC, monitored with Prometheus/Grafana/ELK, and tested with a boto3 fault-injection script that terminates nodes under load</p>
         <ul class="pill-row">
           <li class="pill">Golang</li>
           <li class="pill">Redis</li>
@@ -277,7 +275,7 @@
       </div>
       <div class="project-card-actions">
         <a href="https://github.com/JesFusion/Hermes" target="_blank" class="btn btn-ghost btn-sm">View repo</a>
-        <button type="button" class="btn btn-disabled btn-sm" aria-disabled="true" data-toast="Project is still being worked on.">Live demo</button>
+        <!-- <button type="button" class="btn btn-disabled btn-sm" aria-disabled="true" data-toast="Project is still being worked on.">Live demo</button> -->
       </div>
     </article>
 
@@ -286,7 +284,8 @@
     </div>
 
     <div class="projects-more">
-      <a href="#!" class="btn btn-solid btn-more-projects" data-toast="More projects coming soon...">More Projects <span aria-hidden="true">&rarr;</span></a>
+      <!-- <a href="#!" class="btn btn-solid btn-more-projects" data-toast="More projects coming soon...">More Projects <span aria-hidden="true">&rarr;</span></a> -->
+       
       <!-- <a href="projects.html" class="btn btn-solid btn-more-projects">More Projects <span aria-hidden="true">&rarr;</span></a> -->
     </div>
   </section>
@@ -296,8 +295,8 @@
 <footer class="site-footer" id="contact">
   <div class="footer-inner">
     <div class="footer-head">
-      <h2>Let's build something reliable</h2>
-      <p>Open to DevOps, cloud automation and platform engineering work.</p>
+      <h2>Let's build reliable systems</h2>
+      <p>Open to Junior DevOps, Cloud, and Platform Engineering roles (Remote). Reach out via email, LinkedIn, or GitHub, or view my latest resume.</p>
     </div>
 
     <div class="footer-icons">
